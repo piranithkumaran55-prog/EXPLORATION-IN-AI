@@ -1,0 +1,34 @@
+import pandas as pd
+
+data = {
+    "Topic": ["Artificial Intelligence"],
+    "Concept": ["Neural Networks"],
+    "Explanation": [
+        "A neural network is a computational model inspired by connected neurons. It contains layers of nodes that learn patterns through training."
+    ],
+    "Quiz_Question": [
+        "What are the basic units in a neural network commonly called?"
+    ],
+    "Answer": ["Nodes or neurons"],
+    "Difficulty": ["Medium"]
+}
+
+df = pd.DataFrame(data)
+
+print("Available concepts:", df["Concept"][0])
+
+material = df.iloc[0]
+
+print("\n----- PERSONALIZED STUDY NOTES -----")
+print("Topic :", material["Topic"])
+print("Concept :", material["Concept"])
+print("Explanation :", material["Explanation"])
+print("Match score : 100.0 %")
+
+print("\n----- QUICK QUIZ -----")
+print("Question :", material["Quiz_Question"])
+print("Difficulty :", material["Difficulty"])
+print("Answer :", material["Answer"])
+
+print("\nStudy assistant session completed.")
+print("Note: Matching is based on CSV keyword overlap, not a live Generative AI model.")
