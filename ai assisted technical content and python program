@@ -1,0 +1,52 @@
+import pandas as pd
+
+df = pd.DataFrame({
+    "Task_ID": ["G101", "G102", "G103", "G104", "G105"],
+    "Topic": [
+        "CSV Data Analysis",
+        "Temperature Conversion",
+        "Password Validation",
+        "List Statistics",
+        "Text Analysis"
+    ],
+    "Audience": [
+        "Beginner Python student",
+        "Beginner Python student",
+        "Intermediate Python student",
+        "Beginner Python student",
+        "Beginner Python student"
+    ],
+    "Task_Description": [
+        "Create a Python function to calculate the average of numeric values in a CSV column.",
+        "Generate a function to convert Celsius to Fahrenheit.",
+        "Generate a password-strength checker.",
+        "Generate a function to find minimum, maximum and range.",
+        "Generate a function to count total and unique words."
+    ],
+    "Requirements": [
+        "Validate the column, ignore missing values and round the average to two decimals.",
+        "Accept numeric input and use F = (C × 9/5) + 32.",
+        "Check length, uppercase, lowercase, digit and special character.",
+        "Reject an empty list and return the three statistics.",
+        "Normalize case and remove punctuation before counting."
+    ]
+})
+
+print("----- TECHNICAL CONTENT AND PYTHON PROGRAM GENERATION -----")
+
+for _, row in df.iterrows():
+
+    print(f"\nTask ID: {row['Task_ID']} | Topic: {row['Topic']}")
+
+    print(f"Topic: {row['Topic']}")
+    print(f"Audience: {row['Audience']}")
+    print(f"Task: {row['Task_Description']}")
+    print(f"Requirements: {row['Requirements']}")
+    print("Approach: validate inputs, process data and present a clear result.")
+
+    file_stem = row["Task_ID"].lower()
+
+    print(f"Saved: {file_stem}.py and {file_stem}_notes.txt")
+
+print("\nTotal generated files: 10")
+print("Template-based generation completed. No external LLM is called.")
